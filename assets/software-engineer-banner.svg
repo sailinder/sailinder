@@ -38,7 +38,7 @@
     <circle cx="76" cy="24" r="7" fill="#34d399"/>
 
     <text x="105" y="112" font-family="Consolas, 'Courier New', monospace" font-size="31" fill="#e2e8f0">
-      <tspan fill="#38bdf8">Sailinder</tspan><tspan fill="#94a3b8">@engineer</tspan>
+      <tspan fill="#38bdf8">Sailinder</tspan>
     </text>
     <text x="105" y="154" font-family="Consolas, 'Courier New', monospace" font-size="24" fill="#cbd5e1">$ build reliable systems</text>
     <rect x="105" y="172" width="12" height="24" fill="url(#accent)" filter="url(#glow)">
@@ -46,10 +46,10 @@
     </rect>
 
     <g transform="translate(105 206)" font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#94a3b8">
-      <text x="0" y="0">typescript  </text>
-      <text x="122" y="0" fill="#38bdf8">powershell</text>
-      <text x="245" y="0">python</text>
-      <text x="318" y="0" fill="#2dd4bf">cloud-native</text>
+      <text x="0" y="0" fill="#38bdf8">C# / .NET</text>
+      <text x="122" y="0">AI</text>
+      <text x="160" y="0" fill="#38bdf8">PowerShell</text>
+      <text x="283" y="0" fill="#2dd4bf">cloud-native</text>
     </g>
   </g>
 
